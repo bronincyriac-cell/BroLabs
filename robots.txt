@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://bronincyriac-cell.github.io/sitemap.xml
